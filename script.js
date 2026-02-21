@@ -30,7 +30,7 @@ const player = {
     y: 0,
     speed: 15, // Horizontal speed
     vy: 0, // Vertical velocity
-    gravity: 0,
+    gravity: 1,
     jumpPower: -26, // Increased from -22 for a higher jump
     isJumping: false,
     width: 0,

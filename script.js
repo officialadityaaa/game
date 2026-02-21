@@ -30,7 +30,7 @@ const player = {
     y: 0,
     speed: 15, // Horizontal speed
     vy: 0, // Vertical velocity
-    gravity: 1.2,
+    gravity: 0,
     jumpPower: -26, // Increased from -22 for a higher jump
     isJumping: false,
     width: 0,
@@ -261,3 +261,4 @@ document.getElementById('playAgainBtn').addEventListener('click', startGame);
 // Init
 calculateDimensions();
 loadLevel(0);
+
